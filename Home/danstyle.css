@@ -1,40 +1,55 @@
-@font-face {
+﻿@font-face {
   font-family: "CustomFont";
   src: url("https://fonts.cdnfonts.com/css/segoe-ui-4") format("woff2"), url("https://fonts.cdnfonts.com/css/segoe-ui-4") format("woff");
 }
-body {
-  background-color: #1B1B1B;
+
+::selection {
+  background: #E90029;
   color: #ffffff;
+}
+
+body {
+  background-color: #141414;
+  color: #f2f2f2;
   font-family: "Noto Sans", sans-serif;
 }
 
 strong {
   font-family: "Noto Sans", sans-serif;
+  color: #FF4D5E;
 }
 
 .breadcrumb {
-  color: #000000;
-  background-color: #E2A446;
+  color: #f2f2f2;
+  background: linear-gradient(90deg, #1c1c1c 0%, #232323 100%);
   border-radius: 0;
   list-style: none;
   flex-direction: row;
+  border-bottom: 3px solid #E90029;
 }
 
 .breadcrumb-element {
   display: inline;
 }
 
+.breadcrumb a {
+  color: #FF4D5E;
+}
+.breadcrumb a:hover {
+  color: #FF7A85;
+}
+
 a {
-  color: black;
+  color: #FF4D5E;
   text-decoration-line: none;
 }
 a:hover {
-  color: #000000;
+  color: #FF7A85;
   text-decoration-line: underline;
 }
 
 #canvas-container canvas {
-  border: 1px solid #e2a446;
+  border: 1px solid #B30020;
 }
 
 ul {
@@ -53,19 +68,18 @@ li {
 }
 
 hr {
-  background-color: #e2a446;
+  background: linear-gradient(90deg, #7A0016 0%, #E90029 50%, #FF4D5E 100%);
+  border: none;
+  height: 2px;
+  opacity: 0.9;
 }
 
 img {
   vertical-align: top;
 }
 
-strong {
-  color: #e2a446;
-}
-
 .jumbotron {
-  background-color: red;
+  background-color: #202020;
 }
 
 p {
@@ -74,20 +88,20 @@ p {
 }
 
 .link:link {
-  color: #E2A446;
+  color: #FF4D5E;
 }
 .link:visited {
-  color: #8d6cff;
+  color: #D98A93;
 }
 .link:hover {
-  color: orangered;
+  color: #FF7A85;
 }
 
 .link-colorless {
-  color: white;
+  color: #f2f2f2;
 }
 .link-colorless:hover {
-  color: white;
+  color: #ffffff;
 }
 
 .centre {
@@ -115,7 +129,7 @@ p {
 }
 
 .card_box {
-  background-color: #2b3938;
+  background-color: #1d1d1d;
   border-radius: 15px;
   height: 200px;
   border-style: solid;
@@ -123,12 +137,19 @@ p {
   border-bottom-left-radius: 15px;
   border-top-right-radius: 15px;
   border-bottom-right-radius: 15px;
-  border-width: 2px;
-  border-color: #e2a446;
+  border-width: 1px;
+  border-color: #4a4a4a;
+  border-top: 3px solid #B30020;
   /* Set maximum width and height for the card box */
   /* Add padding or margin if desired */
   /* Enable scrolling if the content exceeds the container's dimensions */
   overflow: auto;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.card_box:hover {
+  border-color: #6a2a33;
+  border-top-color: #E90029;
 }
 
 /* Media query for narrower screens */
@@ -156,7 +177,7 @@ p {
   background-repeat: no-repeat;
   background-size: contain;
   background-position: center;
-  background-color: #1b1b1b;
+  background-color: #141414;
   border-top-left-radius: 15px;
   border-bottom-left-radius: 15px;
 }
@@ -171,7 +192,7 @@ p {
   border-color: blue;
   border-width: 0;
   border-left-width: 5px;
-  border-color: #1b1b1b;
+  border-color: #141414;
 }
 
 .textCentre {
@@ -181,9 +202,11 @@ p {
 .experience-bubble {
   border-style: solid;
   border-radius: 10px;
-  border-color: #2b3938;
-  border-width: 2px;
+  border-color: #3f3f3f;
+  border-width: 1px;
+  border-left: 4px solid #E90029;
   padding: 10px;
+  background-color: #1b1b1b;
 }
 
 /* common styles !!!YOU DON'T NEED THEM */
@@ -202,7 +225,7 @@ p {
   margin-right: 17px;
 }
 .container .button-effect a:nth-child(1) {
-  background-color: #2b3938;
+  background-color: #2a2a2a;
 }
 
 /* button styles !!!YOU NEED THEM
@@ -222,12 +245,14 @@ p {
   width: 150px;
   border-radius: 5;
   overflow: hidden;
+  color: #f2f2f2;
+  border: 1px solid #6a2a33;
 }
 
 /* effect-1 styles */
 .button.arrow-effect {
   transition: all 0.2s linear 0s;
-  background-color: #2b3938;
+  background-color: #262626;
 }
 .button.arrow-effect:before {
   content: "\f178";
@@ -246,6 +271,9 @@ p {
 }
 .button.arrow-effect:hover {
   text-indent: -20px;
+  background: linear-gradient(135deg, #B30020 0%, #E90029 100%);
+  color: #ffffff;
+  border-color: #E90029;
 }
 .button.arrow-effect:hover:before {
   opacity: 1;
@@ -262,13 +290,13 @@ p {
 /* common arrow styles */
 .line-vertical, .line-horizontal {
   position: relative;
-  background: #2b3938;
+  background: #E90029;
 }
 
 /* common arrow styles */
 .line-vertical, .line-horizontal {
   position: relative;
-  background: #2b3938;
+  background: #E90029;
 }
 
 .arrow-up:after,
@@ -290,7 +318,7 @@ p {
 
 .arrow-up:after {
   top: -15px;
-  border-bottom: 15px solid #2b3938;
+  border-bottom: 15px solid #E90029;
 }
 
 #unity-container {
